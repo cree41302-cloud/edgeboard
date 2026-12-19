@@ -1,0 +1,5 @@
+{
+  "status": "not_configured",
+  "message": "Add SPORTSGAMEODDS_API_KEY as a GitHub Actions secret to enable the live feed.",
+  "events": []
+}
