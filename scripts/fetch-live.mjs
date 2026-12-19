@@ -2,7 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 
 const apiKey = process.env.SPORTSGAMEODDS_API_KEY;
 const outputPath = new URL('../data/live-events.json', import.meta.url);
-const leagues = 'NBA,NFL,MLB,NHL,NCAAB,NCAAF';
+const leagues = 'NBA,NFL,MLB';
 
 if (!apiKey) {
   console.log('SPORTSGAMEODDS_API_KEY is not configured; keeping the static dashboard in demo/manual mode.');
